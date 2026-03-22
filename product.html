@@ -44,15 +44,20 @@
             <p>Download App</p>
           </div>
         </div>
-
-        <p><i class="fa-solid fa-cart-shopping"></i> Cart</p>
+        <p class="cart" onclick="goToCart()">
+          <i class="fa-solid fa-cart-shopping"></i> Cart
+        </p>
       </div>
 
       <div class="product-container">
         <div id="product-details"></div>
 
         <h3>More Products</h3>
-        <div id="more-products" class="product-grid" class="d-flex gap-3 flex-wrap"></div>
+        <div
+          id="more-products"
+          class="product-grid"
+          class="d-flex gap-3 flex-wrap"
+        ></div>
       </div>
     </div>
 
@@ -91,7 +96,7 @@
 
     <!-- 🔥 BUTTONS MOVED HERE -->
     <div class="buttons">
-      <button class="cart-btn">Add to Cart</button>
+      <button class="cart-btn" id="addToCartBtn">Add to Cart</button>
       <button class="buy-btn">Buy Now</button>
     </div>
   </div>
@@ -99,6 +104,21 @@
 </div>
 `;
       }
+      document.getElementById("addToCartBtn").onclick = function () {
+        // Get cart from localStorage
+        let cart = JSON.parse(localStorage.getItem("cart-products")) || [];
+
+        // Check if product already exists in cart
+        const exists = cart.find((p) => p.name === product.name);
+
+        if (!exists) {
+          cart.push({ ...product, quantity: 1 });
+          localStorage.setItem("cart-products", JSON.stringify(cart));
+          alert("Product added to cart!");
+        } else {
+          alert("Product is already in the cart");
+        }
+      };
       window.onload = function () {
         LoadMoreProducts();
       };

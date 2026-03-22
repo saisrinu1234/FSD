@@ -1,6 +1,5 @@
 .container {
   width: 80%;
-  height: 100vh;
 }
 body {
   width: 100%;
@@ -183,4 +182,111 @@ footer {
 hr{
   border: rgb(185, 62, 62);
   height: 1px;
+}
+
+.cart:hover{
+  background-color: #f1f3f6;
+  color: #2874f0; /* Flipkart blue */
+}
+.cart-product {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px 0;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.cart-product:hover {
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transform: scale(1.02);
+  background-color: #f9f9f9;
+}
+
+/* Product image */
+.cart-product img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Details container */
+.cart-product .details {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* take remaining space */
+}
+
+/* Name */
+.cart-product .details h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Price and discount */
+.cart-product .price {
+  font-weight: bold;
+  margin-top: 5px;
+  font-size: 18px;
+}
+
+.cart-product .discount {
+  color: green;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+/* Quantity + Remove section */
+.cart-product .actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Quantity buttons */
+.cart-product .qty-btn {
+  padding: 5px 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  background: #f1f1f1;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cart-product .qty-display {
+  padding: 0 8px;
+  font-weight: 600;
+}
+
+/* Remove button */
+.cart-product .remove-btn {
+  padding: 5px 12px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Subtotal */
+.cart-product .subtotal {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+}
+
+.empty-cart {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #555;
+  margin-top: 50px;
 }
