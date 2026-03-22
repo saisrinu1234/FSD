@@ -1,0 +1,254 @@
+<!doctype html>
+<html>
+  <head>
+    <title>flipkart</title>
+
+    <link rel="stylesheet" href="index.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <script src="fashion.js"></script>
+  <body>
+    <div class="container">
+      <!-- HEADER -->
+      <div class="head">
+        <img src="images/flipkartimage.png" class="logo" />
+
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Location Not Set
+          <span class="blue-text">Select your Location ></span>
+        </p>
+      </div>
+
+      <!-- SEARCH BAR -->
+      <div class="searchcontainer">
+        <input
+          type="text"
+          placeholder="🔍 Search for Products,Brands,Sellers"
+          class="searchbar"
+        />
+
+        <p>
+          <i class="fa-solid fa-user"></i>
+          <a href="login.html" target="_self" class="login">Login</a>
+        </p>
+
+        <div class="menu">
+          <span class="more-btn">More</span>
+
+          <div class="dropdown">
+            <p>Notifications</p>
+            <p>Customer Care</p>
+            <p>Advertise</p>
+            <p>Download App</p>
+          </div>
+        </div>
+
+        <p><i class="fa-solid fa-cart-shopping"></i> Cart</p>
+      </div>
+
+      <!-- NAVIGATION -->
+      <div>
+        <div class="nav">
+          <div class="nav-item active" onclick="showPage('foryou', this)">
+            <i class="fa-solid fa-star"></i>
+            <p>For You</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('fashion', this)">
+            <i class="fa-solid fa-shirt"></i>
+            <p>Fashion</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('mobiles', this)">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <p>Mobiles</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('beauty', this)">
+            <i class="fa-solid fa-spa"></i>
+            <p>Beauty</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('electronics', this)">
+            <i class="fa-solid fa-tv"></i>
+            <p>Electronics</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('home', this)">
+            <i class="fa-solid fa-house"></i>
+            <p>Home</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('appliances', this)">
+            <i class="fa-solid fa-blender"></i>
+            <p>Appliances</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('toys', this)">
+            <i class="fa-solid fa-puzzle-piece"></i>
+            <p>Toys</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('food', this)">
+            <i class="fa-solid fa-utensils"></i>
+            <p>Food</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('auto', this)">
+            <i class="fa-solid fa-car"></i>
+            <p>Auto</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('sports', this)">
+            <i class="fa-solid fa-football"></i>
+            <p>Sports</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('books', this)">
+            <i class="fa-solid fa-book"></i>
+            <p>Books</p>
+          </div>
+
+          <div class="nav-item" onclick="showPage('furniture', this)">
+            <i class="fa-solid fa-couch"></i>
+            <p>Furniture</p>
+          </div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="content" id="content"></div>
+      </div>
+      <footer class="footer">
+        <div class="foot-container">
+          <div class="top-container">
+            <div class="details-container">
+              <div style="width: 25%">
+                <h5>ABOUT</h5>
+                <p>Contact Us</p>
+                <p>About Us</p>
+                <p>Careers</p>
+                <p>Flipkart Stories</p>
+                <p>Press</p>
+                <p>Corporate Information</p>
+              </div>
+              <div style="width: 25%">
+                <h5>GROUP COMPANIES</h5>
+                <p>Myntra</p>
+                <p>Cleartrip</p>
+                <p>Shopsy</p>
+              </div>
+              <div style="width: 25%">
+                <h5>HELP</h5>
+                <p>Payments</p>
+                <p>Shipping</p>
+                <p>Cancellation & Returns</p>
+                <p>FAQ</p>
+              </div>
+              <div style="width: 25%">
+                <h5>CONSUMER POLICY</h5>
+                <p>Cancellation & Returns</p>
+                <p>Terms Of Use</p>
+                <p>Sercurity</p>
+                <p>Privacy</p>
+                <p>Sitemap</p>
+                <p>Grievance Redressal</p>
+                <p>EPR Compliance</p>
+                <p>FSSAI Food Safety Connect App</p>
+              </div>
+            </div>
+            <div class="address-container">
+              <div style="width: 50%">
+                <h5>Mail Us:</h5>
+                <p>
+                  Flipkart Internet Private Limited,<br />Buildings
+                  Alyssa,Begonia &<br />
+                  Clove Embassy Tech Village,<br />Outer Ring Road,
+                  Devarabeesannahalli Village,<br />Bengulurun, 560103,<br />Karnataka,India
+                </p>
+                <h5>Social:</h5>
+                <div>
+                  <i class="fa-brands fa-instagram"></i>
+                  <i class="fa-brands fa-youtube"></i>
+                  <i class="fa-brands fa-x-twitter"></i>
+                  <i class="fa-brands fa-facebook"></i>
+                </div>
+              </div>
+              <div style="width: 50%">
+                <h5>Registered Office Address:</h5>
+                <p>
+                  Flipkart Internet Private Limited,<br />Buildings
+                  Alyssa,Begonia &<br />
+                  Clove Embassy Tech Village,<br />Outer Ring Road,
+                  Devarabeesannahalli Village,<br />Bengulurun, 560103,<br />Karnataka,India
+                </p>
+                <p>CIN : U5112U5P054767H57</p>
+                <p>Telephone : 9578-24555 / 5978-321456</p>
+              </div>
+            </div>
+          </div>
+          <hr />
+          <div class="bottom-container">
+            <p>Become a Seller</p>
+            <p>Advertize</p>
+            <p>Gift Cards</p>
+            <p>Help Center</p>
+            <p>&copy; 2007-2026 FlipKart.com</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- SCRIPT -->
+    <script>
+      function showPage(page, element) {
+        fetch(page + ".html")
+          .then((res) => {
+            if (!res.ok) {
+              throw new Error("File not found");
+            }
+            return res.text();
+          })
+          .then((data) => {
+            document.getElementById("content").innerHTML = data;
+
+            // // Load page JS
+            // let script = document.createElement("script");
+            // script.src = page + ".js";
+
+            // // Remove old script
+            // let oldScript = document.getElementById("page-script");
+            // if (oldScript) oldScript.remove();
+
+            // script.id = "page-script";
+            // document.body.appendChild(script);
+
+            // 🔥 Call functions instead of loading JS
+            if (page === "foryou") {
+              loadForYou();
+            } else if (page === "fashion") {
+              loadFashion();
+            }
+          })
+          .catch((err) => {
+            console.log("Error:", err);
+            document.getElementById("content").innerHTML =
+              "❌ Page not found: " + page + ".html";
+          });
+
+        // Active nav
+        let items = document.querySelectorAll(".nav-item");
+        items.forEach((i) => i.classList.remove("active"));
+        element.classList.add("active");
+      }
+
+      window.onload = function () {
+        showPage("foryou", document.querySelector(".nav-item"));
+      };
+    </script>
+  </body>
+</html>
