@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Product</title>
+  </head>
+  <link rel="stylesheet" href="product.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <script src="fashion.js"></script>
+  <body>
+    <div class="main-container">
+      <div class="head">
+        <img src="images/flipkartimage.png" class="logo" />
+
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Location Not Set
+          <span class="blue-text">Select your Location ></span>
+        </p>
+      </div>
+
+      <!-- SEARCH BAR -->
+      <div class="searchcontainer">
+        <input
+          type="text"
+          placeholder="🔍 Search for Products,Brands,Sellers"
+          class="searchbar"
+        />
+
+        <p>
+          <i class="fa-solid fa-user"></i>
+          <a href="login.html" target="_self" class="login">Login</a>
+        </p>
+
+        <div class="menu">
+          <span class="more-btn">More</span>
+
+          <div class="dropdown">
+            <p>Notifications</p>
+            <p>Customer Care</p>
+            <p>Advertise</p>
+            <p>Download App</p>
+          </div>
+        </div>
+
+        <p><i class="fa-solid fa-cart-shopping"></i> Cart</p>
+      </div>
+
+      <div class="product-container">
+        <div id="product-details"></div>
+
+        <h3>More Products</h3>
+        <div id="more-products" class="product-grid" class="d-flex gap-3 flex-wrap"></div>
+      </div>
+    </div>
+
+    <script>
+      const product = JSON.parse(localStorage.getItem("selectedProduct"));
+
+      const container = document.getElementById("product-details");
+
+      if (!product) {
+        container.innerHTML = "<p>No product found</p>";
+      } else {
+        container.innerHTML = `
+<div class="product-page">
+
+  <!-- LEFT: IMAGE -->
+  <div class="product-image">
+    <img src="${product.imageUrl}" alt="${product.name}">
+  </div>
+
+  <!-- RIGHT: DETAILS -->
+  <div class="product-info">
+    <h2>${product.name}</h2>
+
+    <p class="price">₹${product.price}</p>
+    <p class="discount">${product.discount}</p>
+
+    <p class="desc">
+      High quality product with best performance. Trusted by thousands of users.
+    </p>
+
+    <ul class="features">
+      <li>✔ 1 Year Warranty</li>
+      <li>✔ Free Delivery</li>
+      <li>✔ 7 Days Replacement</li>
+    </ul>
+
+    <!-- 🔥 BUTTONS MOVED HERE -->
+    <div class="buttons">
+      <button class="cart-btn">Add to Cart</button>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+  </div>
+
+</div>
+`;
+      }
+      window.onload = function () {
+        LoadMoreProducts();
+      };
+    </script>
+  </body>
+</html>
